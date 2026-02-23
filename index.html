@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Fondo profesional moderno */
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #dfe4ea, #ced6e0, #f1f2f6);
+            background-size: 300% 300%;
+            animation: softMove 12s ease infinite;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        @keyframes softMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Encabezado elegante y profesional */
+        .titulo {
+            width: 100%;
+            text-align: center;
+            padding: 30px 0;
+            color: #2a2a2a;
+            border-bottom: 1px solid #c8cdd3;
+        }
+
+        .titulo h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .titulo h2 {
+            font-size: 22px;
+            font-weight: 500;
+            margin: 5px 0 0 0;
+            color: #444;
+        }
+
+        .titulo h3 {
+            font-size: 18px;
+            font-weight: 400;
+            margin: 3px 0 0 0;
+            color: #555;
+        }
+
+        /* Estilos del chatbot */
+        df-messenger {
+            --df-messenger-bot-message: #f1f1f1;
+            --df-messenger-button-titlebar-color: #0077b6;
+            --df-messenger-chat-background-color: #ffffff;
+            --df-messenger-font-color: #000000;
+            --df-messenger-send-icon: #0077b6;
+            --df-messenger-user-message: #34c726;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado  -->
+    <div class="titulo">
+        <h1>Eliezer Pinto</h1>
+        <h2>C.I: 31.222.253</h2>
+        <h3>UC: Inteligencia Artificial</h3>
+    </div>
+
+    <!-- Chatbot -->
+   <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+        intent="WELCOME"
+        chat-title="TAREA_1"
+        chat-icon="c:/Users/eliez/Downloads/asistente-virtual.png"
+        agent-id="27a43237-feaf-45f2-842c-c8445e09aab8"
+        language-code="es"
+    ></df-messenger>
+
+</body>
+</html>
+
